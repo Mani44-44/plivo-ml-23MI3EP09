@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h1>End-of-Turn (EOT) Detection System</h1>
+    <h2>1. Solution Overview</h2>
+    <p>This system detects EOT using <strong>causal acoustic and prosodic features</strong>. By focusing on turn-final pitch declination, energy decay, and timbral signatures (ZCR/MFCCs), the model generalizes across languages without needing ASR or lexical content[cite: 4, 5].</p>
+
+    <h2>2. Results (Out-Of-Fold Performance)</h2>
+    <ul>
+        <li><strong>English:</strong> 1056 ms delay (AUC: 0.710)</li>
+        <li><strong>Hindi:</strong> 665 ms delay (AUC: 0.818)</li>
+    </ul>
+    <p><em>Note: These scores represent honest generalization performance on held-out turns, verified via GroupKFold cross-validation[cite: 7].</em></p>
+
+    <h2>3. Human vs. AI Collaboration</h2>
+    <table>
+        <tr><th>Human</th><th>AI Assistant</th></tr>
+        <tr><td>Identified data leakage; mandated OOF evaluation.</td><td>Generated boilerplate code for feature extraction.</td></tr>
+        <tr><td>Designed multi-scale energy window strategy.</td><td>Debugged Linux/WSL dependency conflicts.</td></tr>
+        <tr><td>Directed Spectral Rolloff & ZCR inclusion.</td><td>Wrote cross-validation and calibration scripts.</td></tr>
+    </table>
+</body>
+</html>
